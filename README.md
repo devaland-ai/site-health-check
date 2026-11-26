@@ -15,7 +15,7 @@ Automated checks cover about a third of the WCAG 2.1 success criteria. Every rep
 ## Quick start
 
 ```bash
-git clone https://github.com/devaland/site-health-check
+git clone https://github.com/devaland-ai/site-health-check
 cd site-health-check
 docker compose up --build
 ```

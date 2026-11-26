@@ -14,7 +14,7 @@ Site Health Check fetches addresses that a visitor types in. That makes it a tar
 - Maximum 25 pages per scan (default 10), same host only.
 - One scan at a time on the whole server; a second request gets a "busy" answer.
 - `robots.txt` is respected. If it cannot be read, the site is not scanned.
-- Honest User-Agent: `SiteHealthCheck/1.0 (+https://github.com/devaland/site-health-check)`.
+- Honest User-Agent: `SiteHealthCheck/1.0 (+https://github.com/devaland-ai/site-health-check)`.
 - Timeouts on every request and every page load; response bodies are capped at 2 MB.
 
 ## Data
